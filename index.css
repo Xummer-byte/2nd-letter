@@ -1,0 +1,31 @@
+body{
+  background-color: pink;
+  font-size:40px;
+}
+
+.a{
+  margin-top:50px;
+  margin-bottom:90px;
+  margin-left:50px;
+}
+
+.a, .b{
+  text-align: center;
+}
+a{
+  text-decoration: none;
+  color: black;
+  font-size: 30px;
+  margin-bottom: -200px;
+  font-size:40px;
+}
+.b1{
+ text-align: center;
+}
+video{
+  border-radius: 20px;
+  margin-left:300px;
+}
+.letter{
+  margin-bottom: -40px;
+}

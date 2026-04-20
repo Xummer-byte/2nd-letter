@@ -1,0 +1,28 @@
+body{
+  background-color: #FBB1BD;
+}
+
+.b{
+  font-style: italic;
+  font-family: Courier New;
+}
+.lttr{
+  font-family: Verdana;
+  margin-top: -40px;
+}
+
+.vid1{
+  width:230px;
+  border-radius: 20px;
+}
+
+.vid2{
+  margin-top:-10px;
+  width: 400px;
+  border-radius: 20px;
+}
+
+.a{
+  margin-top:40px;
+  font-size:50px;
+}
